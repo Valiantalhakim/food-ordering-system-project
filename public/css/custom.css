@@ -1,0 +1,11 @@
+.text-glow-green {
+    text-shadow: 0 0 6px rgba(74, 222, 128, 0.8), 0 0 12px rgba(74, 222, 128, 0.5);
+}
+
+.text-glow-green-soft {
+    text-shadow: 0 0 5px rgba(74, 222, 128, 0.6), 0 0 10px rgba(74, 222, 128, 0.4);
+}
+
+.text-glow-price {
+    text-shadow: 0 0 6px rgba(74, 222, 128, 0.8), 0 0 12px rgba(74, 222, 128, 0.5);
+}

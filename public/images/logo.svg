@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title>Empal Gentong Hj-Lies Uky</title>
+  <desc>Logo sederhana berbentuk mangkuk dengan warna kuning hijau.</desc>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4c542"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="18" fill="#0d120c"/>
+  <circle cx="60" cy="46" r="28" fill="url(#g)" opacity="0.18"/>
+  <path d="M28 60c0 14.36 14.33 26 32 26s32-11.64 32-26v-6H28v6z" fill="#0a0f09" stroke="#22c55e" stroke-width="2"/>
+  <path d="M36 54c0-9.94 10.75-18 24-18s24 8.06 24 18" fill="none" stroke="#f4c542" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 66c0 4.97 6.27 9 14 9s14-4.03 14-9" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="72" cy="42" r="4" fill="#f4c542"/>
+  <circle cx="50" cy="42" r="4" fill="#22c55e"/>
+</svg>
